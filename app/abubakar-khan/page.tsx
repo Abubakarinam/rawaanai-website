@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { site } from "@/lib/site";
+import { site, clientWork } from "@/lib/site";
 import { Nav, WhatsAppIcon, WhatsAppFab } from "@/components/client";
 
 const f = site.founder;
@@ -24,7 +24,7 @@ export default function Founder() {
         nationality: { "@type": "Country", name: "Pakistan" },
         worksFor: { "@type": "Organization", name: site.name, url: site.url },
         founderOf: f.ventures.map((v) => ({ "@type": "Organization", name: v.name, url: v.url.startsWith("http") ? v.url : site.url })),
-        knowsAbout: ["Entrepreneurship", "Artificial intelligence", "AI agents", "Business automation", "E-commerce", "Digital transformation"],
+        knowsAbout: ["Entrepreneurship", "ERP systems", "Fleet management software", "Artificial intelligence", "AI agents", "Business automation", "E-commerce", "Digital transformation"],
         ...(f.sameAs.length ? { sameAs: f.sameAs } : {}),
       },
       { "@type": "Organization", name: site.name, url: site.url, founder: { "@id": `${pageUrl}#person` }, numberOfEmployees: { "@type": "QuantitativeValue", value: site.teamSize } },
@@ -64,7 +64,7 @@ export default function Founder() {
           <div className="wrap grid lg:grid-cols-[1fr_1.8fr] gap-12">
             <div>
               <p className="eyebrow">Biography</p>
-              <h2 className="h-section mt-4">About <span className="serif">{f.name.split(" ")[0]}.</span></h2>
+              <h2 className="h-section mt-4">Who is <span className="serif">{f.name}?</span></h2>
             </div>
             <div className="space-y-6 text-[18px] md:text-[20px] leading-relaxed">
               {f.bio.map((p, i) => <p key={i} className={i ? "text-muted" : ""}>{p}</p>)}
@@ -86,6 +86,24 @@ export default function Founder() {
                 </a>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="section border-t border-line">
+          <div className="wrap">
+            <p className="eyebrow">Selected client work</p>
+            <h2 className="h-section mt-4 max-w-3xl">Projects delivered under <span className="serif">{f.name}&apos;s leadership.</span></h2>
+            <ul className="mt-10 divide-y divide-line border-y border-line">
+              {clientWork.map((c) => (
+                <li key={c.name}>
+                  <a href={c.url} target="_blank" rel="noopener" className="group grid md:grid-cols-[1fr_1.6fr_auto] gap-2 md:gap-8 py-5 items-baseline">
+                    <span className="text-lg font-semibold">{c.name}</span>
+                    <span className="text-muted text-[15px]">{c.type} · {c.desc}</span>
+                    <span className="text-accent-text text-[14px] group-hover:translate-x-1 transition-transform">↗</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

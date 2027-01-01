@@ -5,6 +5,7 @@ import { Nav, Reveal, PerfBadge, ContactForm, Calendly, Logo, WhatsAppIcon, What
 import HeroAgent from "@/components/HeroAgent";
 import Calculator from "@/components/Calculator";
 import Showcase from "@/components/Showcase";
+import ClientWork from "@/components/ClientWork";
 
 const Check = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" className="mt-1 shrink-0 text-accent-text" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
@@ -96,6 +97,14 @@ export default function Home() {
           <div className="wrap">
             <Head eyebrow="Projects" title={<>Don&apos;t take our word for it. <span className="serif">Try them.</span></>} sub="Four working AI systems. Click one, then use it like a customer would." />
             <Reveal><Showcase /></Reveal>
+          </div>
+        </section>
+
+        {/* CLIENT WORK */}
+        <section id="clients" className="section border-t border-line">
+          <div className="wrap">
+            <Head eyebrow="Client work" title={<>Delivered for clients in <span className="serif">Saudi Arabia and beyond.</span></>} sub="Websites, ERPs and operations systems our team has built and launched. Click any project to see it live." />
+            <ClientWork />
           </div>
         </section>
 
@@ -321,6 +330,7 @@ export default function Home() {
           <div>
             <p className="flex items-center gap-2.5 font-semibold"><Logo /> {site.name}</p>
             <p className="mt-2 text-[14px] text-faint">AI agents, automation and websites · Pakistan · GCC · UK · US</p>
+            <p className="mt-1 text-[14px] text-faint">Founded by <Link href={site.founder.slug} className="hover:text-fg underline underline-offset-4">{site.founder.name}</Link>, Founder &amp; CEO</p>
           </div>
           <PerfBadge />
           <div className="flex gap-6 text-[14px] text-muted">

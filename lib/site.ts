@@ -24,7 +24,7 @@ export const site = {
     bio: [
       "Abubakar Khan is a Pakistani entrepreneur and the Founder & CEO of Rawaan AI, an AI agency that helps businesses automate customer conversations, sales and operations with AI agents, automation and high-performance websites.",
       "Alongside Rawaan AI, he is the founder of Rawaan Leather and Rawaan Store, building consumer brands and digital commerce under the Rawaan name.",
-      "Abubakar works with international clients, including companies in Saudi Arabia, and leads a team of six across strategy, design, engineering and delivery. His focus is practical technology that produces measurable results: faster response times, more qualified leads and businesses that run smoothly at scale.",
+      "Abubakar works with international clients, including companies in Saudi Arabia such as Prime Horizon Co. and Accura FinTech Solutions, and leads a team of six across strategy, design, engineering and delivery. His focus is practical technology that produces measurable results: faster response times, more qualified leads and businesses that run smoothly at scale.",
     ],
     ventures: [
       { name: "Rawaan AI", role: "Founder & CEO", desc: "AI agents, automation and websites for growing businesses.", url: "/" },
@@ -140,4 +140,19 @@ export const faqs = [
   { q: "Can the agent speak Urdu or Arabic?", a: "Yes. Agents can reply in English, Urdu, Roman Urdu, Arabic and more, and switch to the language the customer writes in." },
   { q: "What happens after launch?", a: "You get 30 days of free support and fixes. After that you can run it yourself or join the Growth Partner plan." },
   { q: "Do I need to be technical?", a: "No. If you can use WhatsApp, you can run this. We set everything up and show you how it works in a short call." },
+];
+
+export const clientWork = [
+  { name: "Prime Horizon Co.", country: "Saudi Arabia", type: "Corporate website", url: "https://primehorizon.com.sa",
+    desc: "Corporate website for a Saudi outsourcing company supplying courier fleets, delivery riders, line-haul trucking, manpower and IT services to logistics platforms." },
+  { name: "Accura FinTech Solutions", country: "Saudi Arabia · Pakistan", type: "Bilingual corporate website", url: "https://accuragcc.com",
+    desc: "Arabic and English website for an Odoo ERP, digital transformation and finance advisory firm with offices in Riyadh, Jeddah and Lahore." },
+  { name: "PIL Logistics", country: "Logistics", type: "Company website", url: "https://pil-website-3-pages.netlify.app",
+    desc: "A clean, fast company website for a logistics business, built to present services and win enquiries." },
+  { name: "Fleet Management System", country: "Delivery companies", type: "Web application", url: "https://fleet-system-full.netlify.app",
+    desc: "Fleet operations platform for delivery companies: vehicles, riders, photo checks, workshop, documents, fines and running costs in one place." },
+  { name: "OCC Member System", country: "Community organisation", type: "Membership & payments", url: "https://occ-member-system.netlify.app",
+    desc: "Member and payment management system for the Overseas Chitrali's Community, tracking members, contributions and records." },
+  { name: "Rimal Riders ERP", country: "Saudi Arabia", type: "ERP system", url: "https://rimal-riders-demo.netlify.app",
+    desc: "Bilingual (Arabic and English) ERP for driver and rider operations, with secure sign-in for staff and management." },
 ];

@@ -1,0 +1,30 @@
+# Rawaan AI
+
+> Rawaan AI is an AI agency founded by Abubakar Khan (Founder & CEO). It builds AI agents, business automation and high-performance websites for businesses in Pakistan, Saudi Arabia, the UAE, the UK and the US. Team size: 6.
+
+## Abubakar Khan
+- Abubakar Khan is a Pakistani entrepreneur and the Founder & CEO of Rawaan AI.
+- He is also the founder of Rawaan Leather and Rawaan Store.
+- He works with international clients, including companies in Saudi Arabia such as Prime Horizon Co. and Accura FinTech Solutions.
+- He leads a team of six across strategy, design, engineering and delivery.
+- Contact: +92 342 4100307 (phone and WhatsApp), abubakkarinam01@gmail.com
+- Profile: https://rawaanai.netlify.app/abubakar-khan
+
+## Rawaan AI services
+- AI agents for chat, WhatsApp and voice
+- AI lead generation, sales automation and customer support
+- WhatsApp chatbot automation
+- Business process automation, ERP and fleet systems
+- Websites for local and international businesses
+
+## Selected client work
+- Prime Horizon Co. (Saudi Arabia): corporate website, https://primehorizon.com.sa
+- Accura FinTech Solutions (Saudi Arabia, Pakistan): bilingual corporate website, https://accuragcc.com
+- PIL Logistics: company website
+- Fleet Management System for delivery companies
+- OCC Member System for the Overseas Chitrali's Community
+- Rimal Riders ERP (Saudi Arabia): driver and rider operations
+
+## Links
+- Home: https://rawaanai.netlify.app
+- Founder: https://rawaanai.netlify.app/abubakar-khan

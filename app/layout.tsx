@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   openGraph: { title: `${site.name}: every lead answered in 30 seconds`, description: site.description, type: "website", siteName: site.name },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
+  authors: [{ name: site.founder.name, url: `${site.url}${site.founder.slug}` }],
+  creator: site.founder.name,
+  publisher: site.name,
 };
 
 export const viewport: Viewport = {
