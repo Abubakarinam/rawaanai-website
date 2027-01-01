@@ -37,7 +37,7 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", name: site.name, url: site.url, telephone: site.phone, areaServed: ["PK", "AE", "SA", "GB", "US"], contactPoint: { "@type": "ContactPoint", telephone: site.phone, contactType: "sales", availableLanguage: ["English", "Urdu", "Arabic"] } },
+      { "@type": "Organization", name: site.name, url: site.url, telephone: site.phone, founder: { "@type": "Person", "@id": `${site.url}${site.founder.slug}#person`, name: site.founder.name, url: `${site.url}${site.founder.slug}` }, areaServed: ["PK", "AE", "SA", "GB", "US"], contactPoint: { "@type": "ContactPoint", telephone: site.phone, contactType: "sales", availableLanguage: ["English", "Urdu", "Arabic"] } },
       ...catalogue.map((s) => ({ "@type": "Service", name: s.name, url: `${site.url}/services/${s.slug}`, provider: { "@type": "Organization", name: site.name }, description: s.short })),
       { "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     ],
@@ -225,7 +225,7 @@ export default function Home() {
             <Reveal className="card p-7 md:p-10 flex flex-col">
               <p className="eyebrow">Talk to a human</p>
               <h3 className="mt-6 text-3xl font-semibold tracking-tight leading-tight">Real people behind <span className="serif">every agent.</span></h3>
-              <p className="mt-4 text-muted text-[16px]">You talk directly to the people building your system. No account managers, no hand-offs. Message us on WhatsApp and get a reply the same day.</p>
+              <p className="mt-4 text-muted text-[16px]">Rawaan AI was founded by <Link href={site.founder.slug} className="text-fg underline underline-offset-4">{site.founder.name}</Link>. You talk directly to the people building your system. No account managers, no hand-offs. Message us on WhatsApp and get a reply the same day.</p>
               <div className="mt-auto pt-8 flex flex-col sm:flex-row gap-3">
                 <a href={site.whatsapp} target="_blank" rel="noopener" className="btn btn-primary"><WhatsAppIcon /> WhatsApp us</a>
                 <a href={site.phoneHref} className="btn btn-ghost">📞 {site.phone}</a>
@@ -300,6 +300,7 @@ export default function Home() {
           <div className="flex gap-6 text-[14px] text-muted">
             <a href={site.whatsapp} target="_blank" rel="noopener" className="hover:text-fg">WhatsApp</a>
             <a href={site.phoneHref} className="hover:text-fg">{site.phone}</a>
+            <Link href={site.founder.slug} className="hover:text-fg">Founder: {site.founder.name}</Link>
             <Link href="/privacy" className="hover:text-fg">Privacy</Link>
           </div>
         </div>

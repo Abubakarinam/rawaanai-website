@@ -4,7 +4,7 @@ const waText = (t: string) => `https://wa.me/923424100307?text=${encodeURICompon
 export const site = {
   name: "Rawaan AI",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://rawaanai.netlify.app",
-  email: "", // TODO: business email for leads
+  email: "abubakkarinam01@gmail.com",
   phone: "+92 342 4100307",
   phoneHref: "tel:+923424100307",
   whatsapp: waText("Hi Rawaan AI! I saw your website and I'd like to know more about an AI agent / website for my business."),
@@ -13,6 +13,14 @@ export const site = {
   description:
     "AI agents, automation and fast websites for clinics, real estate and service businesses. Every enquiry answered in 30 seconds, followed up and booked. Fixed price, live in 14 days.",
   socials: { linkedin: "#" },
+  founder: {
+    name: "Abubakar Khan",
+    alternateName: "Muhammad Abubakar",
+    slug: "/abubakar-khan",
+    role: "Founder of Rawaan AI",
+    location: "Pakistan",
+    sameAs: [] as string[], // TODO: LinkedIn, GitHub, Instagram, Upwork profile URLs
+  },
 };
 
 export const services = [
