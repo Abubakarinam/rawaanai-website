@@ -17,6 +17,7 @@ export const site = {
   founder: {
     name: "Abubakar Khan",
     initials: "AK",
+    photo: "/abubakar-khan.jpg",
     slug: "/abubakar-khan",
     title: "Founder & CEO",
     location: "Pakistan",

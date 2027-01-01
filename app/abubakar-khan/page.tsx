@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import { site, clientWork } from "@/lib/site";
 import { Nav, WhatsAppIcon, WhatsAppFab } from "@/components/client";
@@ -19,7 +20,7 @@ export default function Founder() {
     "@graph": [
       { "@type": "ProfilePage", "@id": `${pageUrl}#page`, url: pageUrl, name: `${f.name}, ${f.title} of ${site.name}`, mainEntity: { "@id": `${pageUrl}#person` } },
       {
-        "@type": "Person", "@id": `${pageUrl}#person`, name: f.name, url: pageUrl, jobTitle: `${f.title}, ${site.name}`,
+        "@type": "Person", "@id": `${pageUrl}#person`, name: f.name, url: pageUrl, jobTitle: `${f.title}, ${site.name}`, image: `${site.url}${f.photo}`,
         description: f.bio.join(" "), telephone: site.phone, email: `mailto:${site.email}`,
         nationality: { "@type": "Country", name: "Pakistan" },
         worksFor: { "@type": "Organization", name: site.name, url: site.url },
@@ -49,8 +50,8 @@ export default function Founder() {
               </div>
             </div>
             <div className="relative mx-auto w-full max-w-sm">
-              <div className="aspect-[4/5] rounded-[28px] border border-line-2 bg-gradient-to-br from-accent/25 via-bg-2 to-bg-2 grid place-items-center overflow-hidden">
-                <span className="serif text-[9rem] leading-none text-accent-text" aria-hidden="true">{f.initials}</span>
+              <div className="relative aspect-[4/5] rounded-[28px] border border-line-2 overflow-hidden bg-bg-2">
+                <Image src={f.photo} alt={`${f.name}, ${f.title} of ${site.name}`} fill priority sizes="(min-width: 1024px) 384px, 90vw" className="object-cover object-[45%_20%]" />
               </div>
               <div className="absolute -bottom-5 left-6 right-6 card !bg-bg/90 backdrop-blur px-5 py-4">
                 <p className="font-semibold">{f.name}</p>

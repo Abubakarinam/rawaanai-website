@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { site, services, faqs } from "@/lib/site";
 import { catalogue, industriesServed, integrations } from "@/lib/services";
 import { Nav, Reveal, PerfBadge, ContactForm, Calendly, Logo, WhatsAppIcon, WhatsAppFab } from "@/components/client";
@@ -260,8 +261,8 @@ export default function Home() {
           <div className="wrap">
             <Head eyebrow="Leadership" title={<>Meet the <span className="serif">founder.</span></>} />
             <Reveal className="card overflow-hidden grid md:grid-cols-[minmax(0,340px)_1fr]">
-              <div className="relative min-h-[300px] bg-gradient-to-br from-accent/25 via-bg-2 to-bg-2 grid place-items-center">
-                <span className="serif text-[8rem] leading-none text-accent-text" aria-hidden="true">{site.founder.initials}</span>
+              <div className="relative min-h-[380px] bg-bg-2">
+                <Image src={site.founder.photo} alt={`${site.founder.name}, ${site.founder.title} of ${site.name}`} fill sizes="(min-width: 768px) 340px, 100vw" className="object-cover object-[45%_20%]" />
               </div>
               <div className="p-7 md:p-12 flex flex-col">
                 <p className="font-mono text-[12px] text-accent-text">{site.founder.title}</p>
