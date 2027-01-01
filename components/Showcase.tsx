@@ -29,7 +29,7 @@ export default function Showcase() {
             <span className="text-2xl" aria-hidden="true">{x.icon}</span>
             <p className="mt-2 font-mono text-[10.5px] uppercase tracking-wider text-faint">Project {k + 1}</p>
             <p className="mt-1 text-[15px] font-semibold leading-snug">{x.label}</p>
-            <p className="mt-1 text-[12.5px] text-muted">{x.title} · demo</p>
+            <p className="mt-1 text-[12.5px] text-muted">{x.title}</p>
             <p className={`mt-3 text-[12.5px] font-medium ${i === k ? "text-accent-text" : "text-muted"}`}>{i === k ? "● Now showing" : "Try it live →"}</p>
           </button>
         ))}

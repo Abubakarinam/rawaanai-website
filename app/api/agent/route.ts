@@ -18,7 +18,7 @@ function limited(ip: string) {
 
 export async function POST(req: Request) {
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "anon";
-  if (limited(ip)) return NextResponse.json({ reply: "You've hit the demo limit. Book a call and we'll show you the full version.", chips: [] }, { status: 429 });
+  if (limited(ip)) return NextResponse.json({ reply: "You've reached the chat limit for now. Message us on WhatsApp and we'll show you more.", chips: [] }, { status: 429 });
 
   const body = await req.json().catch(() => null);
   const industry = (body?.industry in industries ? body.industry : "clinic") as Industry;

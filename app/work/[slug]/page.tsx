@@ -10,7 +10,7 @@ export const generateStaticParams = () => work.map((w) => ({ slug: w.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const w = work.find((x) => x.slug === slug);
-  return w ? { title: `${w.label} (demo project) | ${site.name}`, description: w.built } : {};
+  return w ? { title: `${w.label} | ${site.name}`, description: w.built } : {};
 }
 
 export default async function Case({ params }: { params: Promise<{ slug: string }> }) {
@@ -22,9 +22,9 @@ export default async function Case({ params }: { params: Promise<{ slug: string 
       <Nav name={site.name} />
       <main className="wrap pt-32 pb-24 max-w-5xl">
         <Link href="/#work" className="text-[14px] text-muted hover:text-fg">← All projects</Link>
-        <p className="eyebrow mt-10">Demo project · {w.tag}</p>
+        <p className="eyebrow mt-10">Project · {w.tag}</p>
         <h1 className="h-section mt-4">{w.icon} {w.label}</h1>
-        <p className="mt-3 text-muted">Built for: {w.title} (demo business) · <span className="text-accent-text">💡 {w.hint}</span></p>
+        <p className="mt-3 text-muted">{w.title} · <span className="text-accent-text">💡 {w.hint}</span></p>
         <div className="mt-10"><DemoFor kind={w.kind} /></div>
         <dl className="mt-12 grid gap-8">
           {[["The problem", w.problem], ["What we built", w.built], ["Projected impact", w.impact], ["Stack", w.stack.join(" · ")]].map(([t, d]) => (

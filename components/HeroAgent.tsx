@@ -7,7 +7,7 @@ export default function HeroAgent() {
       <div className="relative rounded-[28px] border border-line bg-bg-2/80 backdrop-blur-xl shadow-[0_40px_120px_-40px_rgba(0,0,0,.7)] overflow-hidden">
         <AgentChat tabs variant="hero" height={330} autoplay="I have a toothache" />
       </div>
-      <p className="mt-3 text-center font-mono text-[11px] text-faint">Live demo · pick a business, then talk to it like a customer</p>
+      <p className="mt-3 text-center font-mono text-[11px] text-faint">Live AI agent · pick a business, then talk to it like a customer</p>
     </div>
   );
 }

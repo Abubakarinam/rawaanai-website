@@ -94,7 +94,7 @@ export default function Home() {
         {/* WORK */}
         <section id="work" className="section border-t border-line">
           <div className="wrap">
-            <Head eyebrow="Projects · live demos" title={<>Don&apos;t take our word for it. <span className="serif">Try them.</span></>} sub="Four working projects built for real types of business. Click one, then use it like a customer would." />
+            <Head eyebrow="Projects" title={<>Don&apos;t take our word for it. <span className="serif">Try them.</span></>} sub="Four working AI systems. Click one, then use it like a customer would." />
             <Reveal><Showcase /></Reveal>
           </div>
         </section>
@@ -330,7 +330,7 @@ export default function Home() {
             <Link href="/privacy" className="hover:text-fg">Privacy</Link>
           </div>
         </div>
-        <p className="wrap mt-10 text-[12px] text-faint">© {new Date().getFullYear()} {site.name}. Demo builds are concepts made to show our work, not client projects.</p>
+        <p className="wrap mt-10 text-[12px] text-faint">© {new Date().getFullYear()} {site.name}. Business names in the project showcases are examples.</p>
       </footer>
 
       <WhatsAppFab />
