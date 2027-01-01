@@ -46,8 +46,8 @@ export function Nav({ name }: { name: string }) {
           <Logo /> {name}
         </Link>
         <div className="hidden md:flex items-center gap-8 text-[14px] text-muted">
-          {[["Projects", "work"], ["Services", "services"], ["Process", "process"], ["FAQ", "faq"]].map(([l, id]) => (
-            <Link key={l} href={`/#${id}`} className="hover:text-fg transition-colors">{l}</Link>
+          {[["Projects", "/#work"], ["Services", "/#services"], ["Process", "/#process"], ["Founder", site.founder.slug], ["FAQ", "/#faq"]].map(([l, href]) => (
+            <Link key={l} href={href} className="hover:text-fg transition-colors">{l}</Link>
           ))}
         </div>
         <div className="flex items-center gap-2">
