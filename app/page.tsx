@@ -37,7 +37,7 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", name: site.name, url: site.url, telephone: site.phone, founder: { "@type": "Person", "@id": `${site.url}${site.founder.slug}#person`, name: site.founder.name, url: `${site.url}${site.founder.slug}` }, areaServed: ["PK", "AE", "SA", "GB", "US"], contactPoint: { "@type": "ContactPoint", telephone: site.phone, contactType: "sales", availableLanguage: ["English", "Urdu", "Arabic"] } },
+      { "@type": "Organization", name: site.name, url: site.url, telephone: site.phone, founder: { "@type": "Person", "@id": `${site.url}${site.founder.slug}#person`, name: site.founder.name, jobTitle: site.founder.title, url: `${site.url}${site.founder.slug}` }, numberOfEmployees: { "@type": "QuantitativeValue", value: site.teamSize }, areaServed: ["PK", "AE", "SA", "GB", "US"], contactPoint: { "@type": "ContactPoint", telephone: site.phone, contactType: "sales", availableLanguage: ["English", "Urdu", "Arabic"] } },
       ...catalogue.map((s) => ({ "@type": "Service", name: s.name, url: `${site.url}/services/${s.slug}`, provider: { "@type": "Organization", name: site.name }, description: s.short })),
       { "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     ],
@@ -225,7 +225,7 @@ export default function Home() {
             <Reveal className="card p-7 md:p-10 flex flex-col">
               <p className="eyebrow">Talk to a human</p>
               <h3 className="mt-6 text-3xl font-semibold tracking-tight leading-tight">Real people behind <span className="serif">every agent.</span></h3>
-              <p className="mt-4 text-muted text-[16px]">Rawaan AI was founded by <Link href={site.founder.slug} className="text-fg underline underline-offset-4">{site.founder.name}</Link>. You talk directly to the people building your system. No account managers, no hand-offs. Message us on WhatsApp and get a reply the same day.</p>
+              <p className="mt-4 text-muted text-[16px]">A team of {site.teamSize} led by Founder &amp; CEO <Link href={site.founder.slug} className="text-fg underline underline-offset-4">{site.founder.name}</Link>. You talk directly to the people building your system. No account managers, no hand-offs. Message us on WhatsApp and get a reply the same day.</p>
               <div className="mt-auto pt-8 flex flex-col sm:flex-row gap-3">
                 <a href={site.whatsapp} target="_blank" rel="noopener" className="btn btn-primary"><WhatsAppIcon /> WhatsApp us</a>
                 <a href={site.phoneHref} className="btn btn-ghost">📞 {site.phone}</a>
@@ -243,6 +243,32 @@ export default function Home() {
                 </Reveal>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* LEADERSHIP */}
+        <section id="founder" className="section border-t border-line">
+          <div className="wrap">
+            <Head eyebrow="Leadership" title={<>Meet the <span className="serif">founder.</span></>} />
+            <Reveal className="card overflow-hidden grid md:grid-cols-[minmax(0,340px)_1fr]">
+              <div className="relative min-h-[300px] bg-gradient-to-br from-accent/25 via-bg-2 to-bg-2 grid place-items-center">
+                <span className="serif text-[8rem] leading-none text-accent-text" aria-hidden="true">{site.founder.initials}</span>
+              </div>
+              <div className="p-7 md:p-12 flex flex-col">
+                <p className="font-mono text-[12px] text-accent-text">{site.founder.title}</p>
+                <h3 className="mt-3 text-3xl md:text-4xl font-semibold tracking-tight">{site.founder.name}</h3>
+                <p className="mt-5 text-[17px] leading-relaxed">{site.founder.bio[0]}</p>
+                <p className="mt-4 text-muted text-[16px] leading-relaxed">{site.founder.bio[1]} He works with international clients, including companies in Saudi Arabia.</p>
+                <div className="mt-8 grid grid-cols-3 gap-4 border-t border-line pt-6">
+                  {[[String(site.teamSize), "Team members"], ["3", "Companies founded"], ["5", "Markets served"]].map(([n, t]) => (
+                    <div key={t}><p className="text-3xl font-semibold tracking-tight">{n}</p><p className="text-[13px] text-muted">{t}</p></div>
+                  ))}
+                </div>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <Link href={site.founder.slug} className="btn btn-ghost !h-11 text-[14px]">Read full profile <span aria-hidden="true">→</span></Link>
+                </div>
+              </div>
+            </Reveal>
           </div>
         </section>
 

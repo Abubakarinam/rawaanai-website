@@ -13,12 +13,24 @@ export const site = {
   description:
     "AI agents, automation and fast websites for clinics, real estate and service businesses. Every enquiry answered in 30 seconds, followed up and booked. Fixed price, live in 14 days.",
   socials: { linkedin: "#" },
+  teamSize: 6,
   founder: {
     name: "Abubakar Khan",
-    alternateName: "Muhammad Abubakar",
+    initials: "AK",
     slug: "/abubakar-khan",
-    role: "Founder of Rawaan AI",
+    title: "Founder & CEO",
     location: "Pakistan",
+    headline: "Entrepreneur and founder building AI-first companies across Pakistan and the Gulf.",
+    bio: [
+      "Abubakar Khan is a Pakistani entrepreneur and the Founder & CEO of Rawaan AI, an AI agency that helps businesses automate customer conversations, sales and operations with AI agents, automation and high-performance websites.",
+      "Alongside Rawaan AI, he is the founder of Rawaan Leather and Rawaan Store, building consumer brands and digital commerce under the Rawaan name.",
+      "Abubakar works with international clients, including companies in Saudi Arabia, and leads a team of six across strategy, design, engineering and delivery. His focus is practical technology that produces measurable results: faster response times, more qualified leads and businesses that run smoothly at scale.",
+    ],
+    ventures: [
+      { name: "Rawaan AI", role: "Founder & CEO", desc: "AI agents, automation and websites for growing businesses.", url: "/" },
+      { name: "Rawaan Leather", role: "Founder", desc: "A leather goods brand.", url: "https://rawaanleather.netlify.app" },
+      { name: "Rawaan Store", role: "Founder", desc: "An online store and digital commerce brand.", url: "https://rawaanstore.netlify.app" },
+    ],
     sameAs: [] as string[], // TODO: LinkedIn, GitHub, Instagram, Upwork profile URLs
   },
 };
